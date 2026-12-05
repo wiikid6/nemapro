@@ -1,4 +1,4 @@
-This is a vibecoded AI simulation of the C. Elegans OpenWorm Project
+This is a vibecoded AI simulation of the C. Elegans OpenWorm Project that runs on CP/M and tested on Kaypro systems
 
 This was adapted from the Nanotode project: https://github.com/nategri/nanotode
 
